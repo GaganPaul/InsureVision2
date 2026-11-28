@@ -1,0 +1,35 @@
+# Environment files and credentials
+backend/.env
+backend/.env.*
+!backend/.env.example
+!backend/.env.*.example
+*.pem
+*.key
+*credentials*.json
+secrets/
+
+# Python environments and generated files
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/.pytest_cache/
+backend/.coverage
+backend/htmlcov/
+backend/reports/
+
+# Private backend records and uploaded evidence. Static reference CSVs remain tracked.
+backend/data/users.csv
+backend/data/incidents.csv
+backend/data/insurance.csv
+backend/data/contacts.csv
+backend/data/sos_requests.csv
+backend/data/assistance_requests.csv
+backend/data/fault_analysis.csv
+backend/data/factors.csv
+backend/data/vehicle_damage_assessments.csv
+backend/data/damage-images/
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
